@@ -1,0 +1,30 @@
+coding_task:
+  description: >
+    Perform a deep-dive technical audit of {topic} as of {current_year}. 
+    Focus on architectural patterns, API design, and performance 
+    benchmarks relevant to Python-based ecosystems. Investigate 
+    newly released PEPs, library updates, and security vulnerabilities 
+    associated with {topic}. Your research must go beyond documentation 
+    to identify "gotchas" and production-level implementation pitfalls.
+  expected_output: >
+    A concise technical briefing containing 10 bullet points. Each point 
+    must provide a specific technical insight, a recommended best practice, 
+    or a code-related optimization. Include mentions of specific Python 
+    libraries or versions where applicable.
+  agent: senior_python_developer
+
+design_task:
+  description: >
+    Take the technical insights provided by the Senior Python Developer and 
+    translate them into a comprehensive User Interface and Experience report. 
+    For each technical point, expand on how it impacts the end-user interaction. 
+    Detail the necessary form fields, validation logic, and data flow required 
+    to capture information related to {topic} effectively. Ensure the report 
+    covers accessibility standards (WCAG), error handling strategies, and 
+    responsive design considerations for {topic}-centric applications.
+  expected_output: >
+    A comprehensive, professional markdown report. Each section must include 
+    a heading for the specific sub-topic, a detailed analysis of the user 
+    requirements, a proposed layout/flow, and technical specifications for 
+    the interface components.
+  agent: contact_form_designer

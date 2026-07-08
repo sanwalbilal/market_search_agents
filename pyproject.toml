@@ -1,0 +1,29 @@
+[project]
+name = "market_search_agents"
+version = "0.1.0"
+description = "Professional Market Search Agents with Web UI - Powered by CrewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "crewai[tools]==1.14.4",
+    "fastapi==0.104.1",
+    "uvicorn[standard]==0.24.0",
+    "python-dotenv==1.0.0",
+    "pydantic==2.5.0",
+    "pydantic-settings==2.1.0"
+]
+
+[project.scripts]
+market_search_agents = "market_search_agents.main:run"
+run_crew = "market_search_agents.main:run"
+train = "market_search_agents.main:train"
+replay = "market_search_agents.main:replay"
+test = "market_search_agents.main:test"
+run_with_trigger = "market_search_agents.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Market Search Agents - AI Research Platform</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="container">
+                <div class="navbar-brand">
+                    <span class="logo">🔍</span>
+                    <h1 class="title">Market Search Agents</h1>
+                </div>
+                <div class="navbar-menu">
+                    <a href="#" onclick="showSection('home')" class="nav-link active">Analysis</a>
+                    <a href="#" onclick="showSection('history')" class="nav-link">History</a>
+                    <a href="#" onclick="showSection('docs')" class="nav-link">Documentation</a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <div class="container main-content">
+            <!-- Home Section -->
+            <section id="home" class="section active">
+                <div class="hero">
+                    <h2 class="section-title">Market Research Analysis</h2>
+                    <p class="section-subtitle">AI-powered technical and UX analysis for any market or technology</p>
+                </div>
+
+                <div class="grid grid-2">
+                    <!-- Input Panel -->
+                    <div class="card">
+                        <h3 class="card-title">Start New Analysis</h3>
+                        <form id="analysisForm" class="form">
+                            <div class="form-group">
+                                <label for="topic" class="form-label">Research Topic</label>
+                                <input 
+                                    type="text" 
+                                    id="topic" 
+                                    placeholder="e.g., Machine Learning in 2025, Rust Programming, Web3 Development"
+                                    class="form-input"
+                                    required
+                                />
+                                <small class="form-help">Enter a topic to analyze from technical and UX perspectives</small>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-large">
+                                <span class="btn-icon">🚀</span>
+                                Start Analysis
+                            </button>
+                        </form>
+
+                        <div id="formStatus" class="status-box" style="display: none;"></div>
+                    </div>
+
+                    <!-- Status Panel -->
+                    <div class="card">
+                        <h3 class="card-title">Current Analysis</h3>
+                        <div id="statusPanel" class="status-panel">
+                            <div class="empty-state">
+                                <p>🔄 No analysis running</p>
+                                <p class="small">Submit a topic to begin</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Results Section -->
+                <div id="resultsContainer" style="display: none;">
+                    <div class="results-header">
+                        <h3>Analysis Results</h3>
+                        <button onclick="clearResults()" class="btn btn-secondary">Clear</button>
+                    </div>
+
+                    <div class="grid grid-2">
+                        <!-- Technical Insights -->
+                        <div class="card">
+                            <h4 class="card-subtitle">📊 Technical Insights</h4>
+                            <div id="technicalResults" class="results-content"></div>
+                        </div>
+
+                        <!-- UI Recommendations -->
+                        <div class="card">
+                            <h4 class="card-subtitle">🎨 UI/UX Recommendations</h4>
+                            <div id="uiResults" class="results-content"></div>
+                        </div>
+                    </div>
+
+                    <div class="results-actions">
+                        <button onclick="downloadResults()" class="btn btn-secondary">
+                            <span>⬇️</span> Download Results
+                        </button>
+                        <button onclick="shareResults()" class="btn btn-secondary">
+                            <span>📤</span> Share Results
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- History Section -->
+            <section id="history" class="section">
+                <h2 class="section-title">Analysis History</h2>
+                <div id="historyContainer" class="history-container">
+                    <div class="empty-state">
+                        <p>📋 No analyses yet</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Documentation Section -->
+            <section id="docs" class="section">
+                <h2 class="section-title">Documentation</h2>
+                <div class="grid grid-2">
+                    <div class="card">
+                        <h4 class="card-subtitle">About This Platform</h4>
+                        <p>Market Search Agents is an AI-powered research platform that combines technical expertise with UX/UI design insights. It leverages advanced language models and CrewAI orchestration to provide comprehensive market analysis.</p>
+                    </div>
+                    <div class="card">
+                        <h4 class="card-subtitle">How It Works</h4>
+                        <ol>
+                            <li>Submit a research topic</li>
+                            <li>AI agents analyze from technical and UX perspectives</li>
+                            <li>Receive comprehensive insights and recommendations</li>
+                            <li>Export or share results</li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <p>&copy; 2025 Market Search Agents. Powered by CrewAI.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
